@@ -1,0 +1,33 @@
+/* Design tokens: every colour pair here passes WCAG 2.2 AA
+   (checked with my contrast-check tool, see tokens-contrast.json). */
+:root {
+  --paper: #f6f3ec;
+  --surface: #ffffff;
+  --ink: #141414;
+  --muted: #5f5f5a;
+  --line: #d9d4c9;
+  --accent: #c41b13;
+  --on-accent: #ffffff;
+  --sure-bg: #d8f0dd;
+  --likely-bg: #fff1c2;
+  --unsure-bg: #fde3e1;
+  --radius: 14px;
+  --focus: 3px solid #1d4ed8;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #121212;
+    --surface: #1e1e1c;
+    --ink: #f2efe8;
+    --muted: #b8b4ab;
+    --line: #3a3a37;
+    --accent: #ff6b61;
+    --on-accent: #141414;
+    --sure-bg: #1f3d27;
+    --likely-bg: #4a3d0f;
+    --unsure-bg: #4d1f1c;
+    --focus: 3px solid #93b4ff;
+  }
+}

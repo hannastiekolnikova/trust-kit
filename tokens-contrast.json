@@ -1,0 +1,20 @@
+{
+  "project": "Trust Kit design tokens",
+  "pairs": [
+    { "name": "Light: ink on paper", "text": "#141414", "background": "#f6f3ec" },
+    { "name": "Light: muted on paper", "text": "#5f5f5a", "background": "#f6f3ec" },
+    { "name": "Light: muted on surface", "text": "#5f5f5a", "background": "#ffffff" },
+    { "name": "Light: accent on paper", "text": "#c41b13", "background": "#f6f3ec" },
+    { "name": "Light: white on accent button", "text": "#ffffff", "background": "#c41b13" },
+    { "name": "Light: ink on 'sure'", "text": "#141414", "background": "#d8f0dd" },
+    { "name": "Light: ink on 'likely'", "text": "#141414", "background": "#fff1c2" },
+    { "name": "Light: ink on 'unsure'", "text": "#141414", "background": "#fde3e1" },
+    { "name": "Dark: ink on paper", "text": "#f2efe8", "background": "#121212" },
+    { "name": "Dark: muted on surface", "text": "#b8b4ab", "background": "#1e1e1c" },
+    { "name": "Dark: accent on paper", "text": "#ff6b61", "background": "#121212" },
+    { "name": "Dark: text on accent button", "text": "#141414", "background": "#ff6b61" },
+    { "name": "Dark: ink on 'sure'", "text": "#f2efe8", "background": "#1f3d27" },
+    { "name": "Dark: ink on 'likely'", "text": "#f2efe8", "background": "#4a3d0f" },
+    { "name": "Dark: ink on 'unsure'", "text": "#f2efe8", "background": "#4d1f1c" }
+  ]
+}
